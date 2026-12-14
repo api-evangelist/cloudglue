@@ -64,5 +64,172 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cloudglue is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://cloudglue.dev
+Cloudglue provides APIs that transform video content into rich, searchable context for AI applications. By extracting speech transcripts, speaker diarization, visual descriptions, sound cues, and other metadata, developers can build advanced video‑aware AI experiences such as semantic search, conversational agents, and automated video analysis. The platform aims to simplify the integration of video understanding capabilities into modern AI workflows, supporting both real‑time and batch processing scenarios.
+
+**Areas:** Company · VideoAI · API · DataExtraction · MachineLearning
+
+## Cloudglue on APIs.io
+
+Everything profiled for Cloudglue is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudglue/](https://apis.io/providers/cloudglue/)** — or go straight to one of the APIs or properties below.
+
+### APIs (24)
+
+- [Cloudglue Bulk Imports API](https://apis.io/apis/cloudglue/cloudglue-bulk-imports-api/) — The Bulk Imports API from Cloudglue, for bulk imports.
+- [Cloudglue Collections API](https://apis.io/apis/cloudglue/cloudglue-collections-api/) — The Collections API from Cloudglue, for collections.
+- [Cloudglue Data Connectors API](https://apis.io/apis/cloudglue/cloudglue-data-connectors-api/) — The Data Connectors API from Cloudglue, for data connectors.
+- [Cloudglue Deep Search API](https://apis.io/apis/cloudglue/cloudglue-deep-search-api/) — The Deep Search API from Cloudglue, for deep search.
+- [Cloudglue Describe API](https://apis.io/apis/cloudglue/cloudglue-describe-api/) — The Describe API from Cloudglue, for describe.
+- [Cloudglue Extract API](https://apis.io/apis/cloudglue/cloudglue-extract-api/) — The Extract API from Cloudglue, for extract.
+- [Cloudglue Face Detection API](https://apis.io/apis/cloudglue/cloudglue-face-detection-api/) — The Face Detection API from Cloudglue, for face detection.
+- [Cloudglue Face Match API](https://apis.io/apis/cloudglue/cloudglue-face-match-api/) — The Face Match API from Cloudglue, for face match.
+- [Cloudglue File Segments API](https://apis.io/apis/cloudglue/cloudglue-file-segments-api/) — The File Segments API from Cloudglue, for file segments.
+- [Cloudglue Files API](https://apis.io/apis/cloudglue/cloudglue-files-api/) — The Files API from Cloudglue, for files.
+- [Cloudglue Find Moments API](https://apis.io/apis/cloudglue/cloudglue-find-moments-api/) — The Find Moments API from Cloudglue, for find moments.
+- [Cloudglue Frames API](https://apis.io/apis/cloudglue/cloudglue-frames-api/) — The Frames API from Cloudglue, for frames.
+- [Cloudglue Query API](https://apis.io/apis/cloudglue/cloudglue-query-api/) — The Query API from Cloudglue, for query.
+- [Cloudglue Response API](https://apis.io/apis/cloudglue/cloudglue-response-api/) — The Response API from Cloudglue, for response.
+- [Cloudglue Search API](https://apis.io/apis/cloudglue/cloudglue-search-api/) — The Search API from Cloudglue, for search.
+- [Cloudglue Segmentations API](https://apis.io/apis/cloudglue/cloudglue-segmentations-api/) — The Segmentations API from Cloudglue, for segmentations.
+- [Cloudglue Segments API](https://apis.io/apis/cloudglue/cloudglue-segments-api/) — The Segments API from Cloudglue, for segments.
+- [Cloudglue Share API](https://apis.io/apis/cloudglue/cloudglue-share-api/) — The Share API from Cloudglue, for share.
+- [Cloudglue Sites API](https://apis.io/apis/cloudglue/cloudglue-sites-api/) — The Sites API from Cloudglue, for sites.
+- [Cloudglue Tags API](https://apis.io/apis/cloudglue/cloudglue-tags-api/) — The Tags API from Cloudglue, for tags.
+- [Cloudglue Thumbnails API](https://apis.io/apis/cloudglue/cloudglue-thumbnails-api/) — The Thumbnails API from Cloudglue, for thumbnails.
+- [Cloudglue Transcribe API](https://apis.io/apis/cloudglue/cloudglue-transcribe-api/) — The Transcribe API from Cloudglue, for transcribe.
+- [Cloudglue Webhooks API](https://apis.io/apis/cloudglue/cloudglue-webhooks-api/) — The Webhooks API from Cloudglue, for webhooks.
+- [Cloudglue Chat Completions API](https://apis.io/apis/cloudglue/cloudglue-chat-completions-api/) — The Chat Completions API from Cloudglue, for chat completions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Cloudglue Webhooks](https://apis.io/asyncapis/cloudglue/cloudglue-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Cloudglue Agentic Access](https://apis.io/agentic-access/cloudglue/cloudglue-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChatCompletionRequest](https://apis.io/schemas/cloudglue/cloudglue-chat-completion-request/)
+- [Collection](https://apis.io/schemas/cloudglue/cloudglue-collection/)
+- [Describe](https://apis.io/schemas/cloudglue/cloudglue-describe/)
+- [Extract](https://apis.io/schemas/cloudglue/cloudglue-extract/)
+- [NewCollection](https://apis.io/schemas/cloudglue/cloudglue-new-collection/)
+- [NewDescribe](https://apis.io/schemas/cloudglue/cloudglue-new-describe/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cloudglue Context](https://apis.io/jsonld/cloudglue/cloudglue-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cloudglue API Rules](https://apis.io/rules/cloudglue/cloudglue-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cloudglue Authentication](https://apis.io/security/cloudglue/cloudglue-authentication/)
+- [Cloudglue Domain Security](https://apis.io/security/cloudglue/cloudglue-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Cloudglue Plans Pricing](https://apis.io/plans/cloudglue/cloudglue-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Cloudglue Rate Limits](https://apis.io/rate-limits/cloudglue/cloudglue-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://cloudglue.dev)
+- [Documentation](https://docs.cloudglue.dev/)
+- [Getting started](https://docs.cloudglue.dev/getting-started/setup-cloudglue)
+- [API reference](https://docs.cloudglue.dev/llms.txt)
+- [Pricing](https://cloudglue.dev/pricing)
+- [Changelog](https://docs.cloudglue.dev/changelog)
+- [Blog](https://blog.cloudglue.dev)
+- [Terms of service](https://cloudglue.dev/terms)
+- [Privacy policy](https://cloudglue.dev/privacy)
+- [GitHub](https://github.com/cloudglue)
+
+## API Evangelist rating
+
+**Kin Score 59.3** — strong · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 65.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 43.3 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 52.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cloudglue/](https://apis.io/providers/cloudglue/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cloudglue: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cloudglue/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
